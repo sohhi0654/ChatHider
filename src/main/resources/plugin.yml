@@ -1,0 +1,4 @@
+name: ChatHider
+version: 1.0.0
+main: com.example.chathider.ChatHider
+api-version: '1.20'
